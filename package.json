@@ -9,7 +9,8 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "test:carousel-seeds": "node --experimental-strip-types --test tests/carouselTemplateSeedPlan.test.ts",
-    "test:sales-provenance": "node --experimental-strip-types --test tests/salesProvenance.test.ts"
+    "test:sales-provenance": "node --experimental-strip-types --test tests/salesProvenance.test.ts",
+    "test": "node scripts/setup.js"
   },
   "dependencies": {
     "firebase": "^12.13.0",
